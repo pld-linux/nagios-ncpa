@@ -1,0 +1,10 @@
+[Unit]
+Description=Nagios Cross-Platform Agent
+Documentation=https://www.nagios.org/ncpa
+After=network.target local-fs.target
+
+[Service]
+ExecStart=/usr/share/ncpa/ncpa -n
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,40 @@
+PLD paths.
+
+--- ncpa-3.5.1/agent/etc/ncpa.cfg
++++ ncpa-3.5.1/agent/etc/ncpa.cfg
+@@ -53,7 +53,7 @@
+ # LThe PID file location.
+ # Default: pidfile = var/run/ncpa.pid
+ #
+-pidfile = var/run/ncpa.pid
++pidfile = /var/run/ncpa/ncpa.pid
+ 
+ #
+ # Display all mounted disk partitions
+@@ -128,7 +128,7 @@
+ # Listener logging file level, location, and the PID location
+ # Default: logfile = var/log/ncpa_listener.log
+ #
+-logfile = var/log/ncpa_listener.log
++logfile = /var/log/ncpa/ncpa_listener.log
+ 
+ #
+ # Delay the listener (API & web GUI) from starting in seconds
+@@ -263,7 +263,7 @@
+ # Passive logging file level, location, and the PID location
+ # Default: logfile = var/log/ncpa_passive.log
+ #
+-logfile = var/log/ncpa_passive.log
++logfile = /var/log/ncpa/ncpa_passive.log
+ 
+ #
+ # Delay passive checks from starting in seconds
+@@ -345,7 +345,7 @@
+ #
+ # Plugin path where all plugins will be run from.
+ #
+-plugin_path = plugins/
++plugin_path = /usr/lib/nagios/plugins
+ 
+ #
+ # Follow symlinks located in the plugin path

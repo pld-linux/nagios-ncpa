@@ -1,0 +1,1 @@
+d /var/run/ncpa 0755 nagios nagios -
